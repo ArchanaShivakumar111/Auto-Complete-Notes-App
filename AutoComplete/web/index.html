@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notes Autocomplete</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1> <span>Autocomplete</span></h1>
+
+    <div class="toolbar">
+      <input type="text" id="wordInput" placeholder="Type a word/phrase to add to dictionary" />
+      <button id="addBtn">Add Word</button>
+      <button id="delBtn">Delete Word</button>
+      <button id="resetBtn" class="blue">Reset to Sample</button>
+    </div>
+
+    <textarea id="noteInput" placeholder="Start typing notes..."></textarea>
+
+    <!-- 🔹 Autocomplete dropdown -->
+    <ul id="autocomplete"></ul>
+
+    <!-- 🔹 Next-word prediction bar -->
+    <div id="predictionBar"></div>
+
+    <div class="dictionary">
+      <h3>Dictionary (word frequency List)</h3>
+      <ul id="wordList"></ul>
+    </div>
+
+    <p class="footer">Autocomplete + Next-word predictions with frequency.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
